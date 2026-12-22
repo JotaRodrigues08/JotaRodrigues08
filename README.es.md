@@ -38,8 +38,9 @@ ERP sintético de una distribuidora ficticia de EPP en **Microsoft SQL Server**:
 Capa analítica sobre Guardian: inventario de la base de datos, diseño de vistas `d_*` (dimensiones) y `f_*` (hechos) con grano declarado y totales reconciliados, y un Power BI operacional cargando solo las vistas — ventas, pedidos y cuentas por cobrar.
 **Construido con:** SQL Server (vistas) · Power BI · DAX · modelado dimensional
 
-### 🔜 Próximos proyectos del portafolio
-Caso de escenarios de BI (precio × cantidad × ingresos), Curva ABC de utilidad y nuevos estudios de datos — se publicarán aquí a medida que se construyan, sin promesas antes de la entrega.
+### 🔜 Próximo proyecto: DRE — Caso de Controladoria *(en curso)*
+Estado de Resultados (DRE) construido en Power BI: estructura del estado de resultados, medidas de ingresos, costos, gastos y resultado, con lectura gerencial para controladoria.
+**Construido con:** Power BI · DAX · modelado de datos
 
 ## Stack
 

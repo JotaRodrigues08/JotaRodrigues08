@@ -38,8 +38,9 @@ ERP sintético de uma distribuidora fictícia de EPI em **Microsoft SQL Server**
 Camada analítica sobre o Guardian: inventário do banco, desenho de views `d_*` (dimensões) e `f_*` (fatos) com grão declarado e totais reconciliados, e um Power BI operacional carregando só as views — vendas, pedidos e contas a receber.
 **Construído com:** SQL Server (views) · Power BI · DAX · modelagem dimensional
 
-### 🔜 Próximos projetos do portfólio
-Case de cenários de BI (preço × quantidade × receita), Curva ABC de lucro e novos estudos de dados — publicados aqui conforme forem construídos, sem promessa antes da entrega.
+### 🔜 Próximo projeto: DRE — Case de Controladoria *(em andamento)*
+Demonstração do Resultado do Exercício construída em Power BI: estrutura da DRE, medidas de receita, custos, despesas e resultado, com leitura gerencial para controladoria.
+**Construído com:** Power BI · DAX · modelagem de dados
 
 ## Stack
 
